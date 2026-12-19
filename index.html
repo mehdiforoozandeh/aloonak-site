@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="strict-origin">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#FFF9F2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F2B32" media="(prefers-color-scheme: dark)">
+<title>aloonak</title>
+<link rel="icon" type="image/svg+xml" href="brand/mark_face.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="brand/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="aloonak">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="stylesheet" href="css/app.css">
+<link rel="modulepreload" href="js/app.mjs">
+<link rel="modulepreload" href="js/table.mjs">
+<link rel="modulepreload" href="js/detail.mjs">
+<link rel="modulepreload" href="js/filters.mjs">
+<link rel="modulepreload" href="js/ui.mjs">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/" aria-label="aloonak home"><img src="brand/mark_face.svg" alt="" width="30" height="30"><span class="wordmark">al<b>oo</b>nak</span></a>
+  <nav class="tabs" id="tabs" aria-label="Views">
+    <a href="#/" data-route="table">Listings <span class="tab-n"></span></a>
+    <a href="#/needs-info" data-route="needs">Needs info <span class="tab-n"></span></a>
+    <a href="#/map" data-route="map">Map</a>
+    <a href="#/stats" data-route="stats">Stats</a>
+  </nav>
+  <span class="meta" id="meta"></span>
+</header>
+<main id="view" tabindex="-1"><div class="loading"><span class="spinner" aria-hidden="true"></span>Loading listings…</div></main>
+<noscript><p class="msg">This page needs JavaScript.</p></noscript>
+<script type="module" src="js/app.mjs"></script>
+</body>
+</html>
