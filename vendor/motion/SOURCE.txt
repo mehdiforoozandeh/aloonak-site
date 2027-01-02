@@ -1,0 +1,8 @@
+Motion (motion.dev) 15.0.2, MIT license (see LICENSE.md).
+Source: https://registry.npmjs.org/motion/-/motion-15.0.2.tgz (official npm package "motion")
+  tarball sha256 49089308ba14c895e0bf57cfce688ae8908668e806cfa54fb34551f51262166d
+motion.js = package/dist/motion.js, copied unchanged (UMD build; sets globalThis.Motion)
+  sha256 e336d2b1d398ebd0255fe3ec26eb2fceac9bae15bd3dd4b9193801e1bd2145a3
+motion.mjs = 3-line ES module wrapper written for Aloonak: imports motion.js for its
+  side effect and re-exports the functions the site uses. No build step, no CDN.
+Fetched 2026-12-14.
